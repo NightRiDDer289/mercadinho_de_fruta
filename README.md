@@ -1,9 +1,3 @@
-# Roteiro: buscar, editar e deletar alunos
-
-Dec 11, 2026 · @Gabriel
-
-Projeto: cadastro da academia **Pano Bianco** (arquivo `cadastro_academia.py`). Este roteiro explica o que cada nova função precisa fazer, passo a passo, com exemplos de como o programa deve se comportar no terminal. A ideia é que você escreva o código sozinho — aqui não tem código pronto.
-
 ## 1. O que você já tem
 
 - Uma lista chamada `alunos`, onde cada aluno é um **dicionário** com as chaves `matricula`, `nome`, `idade`, `plano` e `modalidade`.
