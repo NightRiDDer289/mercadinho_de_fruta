@@ -2,6 +2,7 @@ academia = "Pano Bianco"
 matricula = 0
 alunos = []
 
+
 planos = {
     "1": "mensal",
     "2": "trimestral",
@@ -57,5 +58,34 @@ def buscarAluno():
 
 
 
-cadastrar()
-buscarAluno()
+# cadastrar()
+# buscarAluno()
+
+
+
+def menu():
+    opcao = ""
+
+    while opcao != "0":
+
+        print(f"=== Academia {academia} ===")
+        print("1 - Cadastrar aluno")
+        print("2 - Listar alunos")
+        print("3 - Buscar aluno")
+        print("4 - Editar aluno")
+        print("5 - Deletar aluno")
+        print("0 - Sair")
+        opcao = input("Escolha uma opção: ")
+
+        if opcao == "1":
+            cadastrar()
+        elif opcao == "2":
+            ...
+        elif opcao == "3":
+            buscarAluno()
+        elif opcao == "4":
+            ...
+        elif opcao == "5":
+            ...
+
+menu()
