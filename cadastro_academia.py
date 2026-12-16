@@ -41,5 +41,21 @@ def cadastrar():
     alunos.append(aluno)
 
 
+def buscarAluno():
+    matricula = int(input("Digite a matrícula: "))
+
+    for aluno in alunos:
+        if aluno["matricula"] == matricula:
+            print(f"Matrícula: {aluno['matricula']}")
+            print(f"Nome: {aluno['nome']}")
+            print(f"Idade: {aluno['idade']}")
+            print(f"Plano: {aluno['plano']}")
+            print(f"Modalidade: {aluno['modalidade']}")
+            break
+    else:
+        print("Aluno não encontrado.")
+
+
+
 cadastrar()
-cadastrar()
+buscarAluno()
