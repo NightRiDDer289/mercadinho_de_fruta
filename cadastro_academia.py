@@ -57,10 +57,35 @@ def buscarAluno():
         print("Aluno não encontrado.")
 
 
+def editarAluno():
 
-# cadastrar()
-# buscarAluno()
+    matricula_aluno = input("Digite a matricula: ")
 
+    for aluno in alunos:
+        if aluno["matricula"] == matricula_aluno:
+            print(f"Matrícula: {aluno['matricula']}")
+            print(f"Nome: {aluno['nome']}")
+            print(f"Idade: {aluno['idade']}")
+            print(f"Plano: {aluno['plano']}")
+            print(f"Modalidade: {aluno['modalidade']}")
+            break
+        else:
+            print("Aluno não encontrado.")
+
+    alteracao = input(
+        "O que deseja alterar? \n1 - Nome \n2 - Idade \n3 - Plano \n4 - Modalidade \nOpção:"
+    )
+
+    if alteracao == "1":
+        novo_nome = input("Digite o novo nome: ")
+        aluno["nome"] = novo_nome
+    elif alteracao == "3":
+        print(planos)
+        novo_plano = input("Digite o novo plano: ")
+        aluno["plano"] = planos[novo_plano]
+        
+    # elif alteracao == "3":
+    # # codigo do vitor
 
 
 def menu():
@@ -84,8 +109,9 @@ def menu():
         elif opcao == "3":
             buscarAluno()
         elif opcao == "4":
-            ...
+            editarAluno()
         elif opcao == "5":
             ...
+
 
 menu()
